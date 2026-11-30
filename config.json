@@ -1,0 +1,233 @@
+{
+  "_doc": "Mọi chữ hiển thị trên video đều lấy từ file này. Ô nào để trống \"\" sẽ hiện 【điền】. Mốc thời gian tính bằng giây, tính từ đầu clip của cảnh đó; số âm = tính ngược từ cuối clip (ví dụ -15 = 15 giây trước khi hết clip); end để null = tới hết cảnh. Các khóa bắt đầu bằng dấu _ chỉ là ghi chú, không hiện lên video. Xem README.md.",
+
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "preset": "veryfast",
+    "crf": 18,
+    "audio_bitrate": "192k",
+    "transition_seconds": 0.4,
+    "placeholder_seconds": 50,
+    "loudnorm": { "I": -16, "TP": -1.5, "LRA": 11 }
+  },
+
+  "layout": {
+    "speaker_width_ratio": 0.5625,
+    "corner_radius": 28
+  },
+
+  "music": {
+    "enabled": false,
+    "file": "",
+    "volume": 0.05
+  },
+
+  "checks": {
+    "min_total_seconds": 180,
+    "max_total_seconds": 300,
+    "min_speaker_seconds": 30,
+    "max_speaker_ratio": 1.5,
+    "min_speaker_width_ratio": 0.45
+  },
+
+  "labels": {
+    "placeholder": "【điền】",
+    "source_prefix": "Nguồn:",
+    "progress_format": "{i} / {n}",
+    "missing_video": "CHÈN VIDEO:",
+    "missing_photo": "CHÈN ẢNH:"
+  },
+
+  "group": {
+    "name": "",
+    "topic_title": "ベトナムの最近の若者",
+    "course": ""
+  },
+
+  "members": {
+    "trung":   { "short_name": "Trung",    "full_name": "", "name_jp": "", "photo": "photos/trung.jpg",   "color": "#E4572E" },
+    "quocanh": { "short_name": "Quốc Anh", "full_name": "", "name_jp": "", "photo": "photos/quocanh.jpg", "color": "#1F7AE0" },
+    "bach":    { "short_name": "Bách",     "full_name": "", "name_jp": "", "photo": "photos/bach.jpg",    "color": "#1E9E5A" },
+    "bao":     { "short_name": "Bảo",      "full_name": "", "name_jp": "", "photo": "photos/bao.jpg",     "color": "#7B5CD6" },
+    "phuong":  { "short_name": "Phương",   "full_name": "", "name_jp": "", "photo": "photos/phuong.jpg",  "color": "#D6336C" }
+  },
+
+  "scenes": [
+    {
+      "id": "opening",
+      "type": "opening",
+      "_note": "Mở đầu: slide tiêu đề -> slide 5 thành viên -> clip cả nhóm chào",
+      "title_seconds": 5,
+      "members_seconds": 7,
+      "clip": "clips/group_open.mp4",
+      "label": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "subtitles": []
+    },
+    {
+      "id": "trung",
+      "type": "speaker",
+      "member": "trung",
+      "_note": "Trung: mở đầu, hook",
+      "clip": "clips/trung.mp4",
+      "part_title": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "graphics": [
+        {
+          "type": "number",
+          "start": 8,
+          "end": 22,
+          "data": {
+            "value": 54000000,
+            "thousands_sep": ".",
+            "prefix": "",
+            "suffix": "",
+            "caption": "",
+            "count_seconds": 1.5
+          },
+          "source": ""
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "quocanh",
+      "type": "speaker",
+      "member": "quocanh",
+      "_note": "Quốc Anh: học và kiếm tiền online",
+      "clip": "clips/quocanh.mp4",
+      "part_title": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "graphics": [
+        {
+          "type": "bar",
+          "start": 10,
+          "end": 28,
+          "data": {
+            "title": "Mua sắm online 2024 tăng 20%",
+            "highlight": "+20%",
+            "_note_bars": "Chỉ số: năm trước = 100, năm 2024 = 120 (tức +20%). Có số liệu thật thì thay value và note.",
+            "bars": [
+              { "label": "2023", "value": 100 },
+              { "label": "2024", "value": 120, "highlight": true }
+            ],
+            "value_suffix": "",
+            "note": "Chỉ số (2023 = 100)"
+          },
+          "source": ""
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "bach",
+      "type": "speaker",
+      "member": "bach",
+      "_note": "Bách: vận động, thể thao",
+      "clip": "clips/bach.mp4",
+      "part_title": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "graphics": [
+        {
+          "type": "people",
+          "start": 10,
+          "end": 26,
+          "data": {
+            "filled": 1,
+            "total": 4,
+            "big_text": "1/4",
+            "title": "sinh viên vận động thường xuyên (2019)"
+          },
+          "source": ""
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "bao",
+      "type": "speaker",
+      "member": "bao",
+      "_note": "Bảo: thức khuya dùng điện thoại",
+      "clip": "clips/bao.mp4",
+      "part_title": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "graphics": [
+        {
+          "type": "survey",
+          "start": 10,
+          "end": 30,
+          "data": {
+            "text_before": "Khảo sát",
+            "number": 520,
+            "text_after": "sinh viên",
+            "image": "photos/bao_screentime.jpg",
+            "caption": ""
+          },
+          "source": ""
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "phuong",
+      "type": "speaker",
+      "member": "phuong",
+      "_note": "Phương: tổng kết. Biểu đồ tròn 24 giờ, cuối cảnh hiện thẻ kết luận của nhóm",
+      "clip": "clips/phuong.mp4",
+      "part_title": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "graphics": [
+        {
+          "type": "pie",
+          "start": 8,
+          "end": 30,
+          "data": {
+            "title": "24 giờ",
+            "total": 24,
+            "unit": "h",
+            "center_text": "24h",
+            "slices": [
+              { "label": "Ngủ",      "value": 8, "color": "#3D5A80" },
+              { "label": "Học/làm",  "value": 8, "color": "#EE6C4D" },
+              { "label": "Vận động", "value": 1, "color": "#2A9D8F" },
+              { "label": "Game/SNS", "value": 2, "color": "#E9B949" },
+              { "label": "Khác",     "value": 5, "color": "#9AA5B1" }
+            ]
+          },
+          "source": ""
+        },
+        {
+          "type": "conclusion",
+          "start": -15,
+          "end": null,
+          "data": {
+            "heading": "",
+            "text": ""
+          },
+          "source": ""
+        }
+      ],
+      "subtitles": []
+    },
+    {
+      "id": "ending",
+      "type": "ending",
+      "_note": "Kết thúc: clip cả nhóm cảm ơn -> màn cảm ơn",
+      "clip": "clips/group_end.mp4",
+      "label": "",
+      "focus": "auto",
+      "zoom": 1.0,
+      "thanks_seconds": 5,
+      "thanks_text": "",
+      "subtitles": []
+    }
+  ]
+}

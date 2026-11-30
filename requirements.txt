@@ -1,0 +1,3 @@
+pillow>=10
+# Tuỳ chọn: tự tìm mặt để crop clip quay dọc / ảnh chân dung
+opencv-python-headless>=4.8,<5

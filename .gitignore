@@ -1,0 +1,8 @@
+build/
+out.mp4
+out_*.mp4
+*_tmp.mp4
+preview/
+__pycache__/
+clips/*
+!clips/.gitkeep
